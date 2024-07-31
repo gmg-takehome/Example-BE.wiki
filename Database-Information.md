@@ -21,4 +21,6 @@ Can probably set limits on name and email lengths
 |published(INT) 1 or 0| 
 
 
-These tables would probably also have dates for all sorts of things, `account_created`, `last_logged_in`, `published_date`, `last_edited` and so on. They'd have `DATE`, `DATETIME` or `TIMESTAMP` data types depending.
+These tables would probably also have:
+ - Dates for all sorts of things, `account_created`, `last_logged_in`, `published_date`, `last_edited` and so on. They'd have `DATE`, `DATETIME` or `TIMESTAMP` data types.
+ - Bunch of other meta info
