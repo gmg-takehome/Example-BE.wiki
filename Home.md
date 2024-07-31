@@ -6,4 +6,4 @@ Here you can find the following:
  - [API Endpoints](https://github.com/gmg-takehome/Example-BE/wiki/API-Endpoints)
  - [Database Information]()
  - [Tech Stack]()
- - [Backend Repo]()
+ - [Backend Repo](https://github.com/gmg-takehome/Example-BE)
