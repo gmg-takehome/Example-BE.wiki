@@ -2,7 +2,7 @@ Welcome to {Example Project}
 
 Here you can find the following:
 
- - [Diagram of Services]()
+ - [Diagram of Services](https://github.com/gmg-takehome/Example-BE/wiki/Diagram-of-Services)
  - [API Endpoints]()
  - [Database Information]()
  - [Tech Stack]()
