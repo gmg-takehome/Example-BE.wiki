@@ -1,0 +1,21 @@
+**Schema**
+
+This might not be 100% accurate to the application (since it doesn't really exist) but should give the gist
+
+|*User*|
+|--|
+|user_id(INT)|
+|first_name(VARCHAR255)|
+|last_name(VARCHAR255)|
+|email(VARCHAR255)|
+
+Can probably set limits on name and email lengths
+
+|*Posts*|
+|--|
+|post_id(INT)|
+|user_id(INT)|
+|text(TEXT)|
+|img_url(TEXT)|
+|category(TINYTEXT)|
+|published(INT) 1 or 0| 
