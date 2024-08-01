@@ -1,4 +1,4 @@
-[Wiki Home](https://github.com/gmg-takehome/Example-BE/wiki
+[Wiki Home](https://github.com/gmg-takehome/Example-BE/wiki)
 
 **Schema**
 
