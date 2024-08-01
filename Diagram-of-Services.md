@@ -1,3 +1,4 @@
+[Wiki Home](https://github.com/gmg-takehome/Example-BE/wiki)
 
 ![gmg_diagram (1)](https://github.com/user-attachments/assets/4007ca2b-9b16-46e7-9124-8f6a871aaead)
 
