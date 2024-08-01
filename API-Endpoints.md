@@ -1,3 +1,5 @@
+[Wiki Home](https://github.com/gmg-takehome/Example-BE/wiki)
+
 **API Endpoints**
 
 |Endpoint|Type|Request Parameters|Response Parameters|Description|
