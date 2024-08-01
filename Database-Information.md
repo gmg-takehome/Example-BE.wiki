@@ -1,3 +1,5 @@
+[Wiki Home](https://github.com/gmg-takehome/Example-BE/wiki
+
 **Schema**
 
 This might not be 100% accurate to the application (since it doesn't really exist) but should give the gist
