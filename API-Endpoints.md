@@ -2,7 +2,7 @@
 
 **API Endpoints**
 
-|Endpoint|Type|Request Parameters|Response Parameters|Description|
+|Endpoint|Type|Request|Response|Description|
 |--|--|--|--|--|
 |/posts/category/:CATEGORY|GET||<pre>{<br>"posts" :<br>  [postID(integer) :<br>    {<br>      "author":name,<br>      "category":category,<br>      "img":url,<br>      "previewText":text,<br>      "url":url <br>    },...<br>  ]<br>}</pre>|Returns all posts of a single category|
 |/posts/author/:AUTHOR|GET||<pre>{<br>"posts" :<br>  [postID(integer) :<br>    {<br>      "author":name,<br>      "category":category,<br>      "img":url,<br>      "previewText":text,<br>      "url":url <br>    },...<br>  ]<br>}</pre>|Returns all posts of a single category|
@@ -15,3 +15,9 @@ Some other example endpoints would include:
   - Register
   - Login
   - Publish (from draft to public)
+
+Some examples of error responses:
+
+ - `401` when a user tries to access drafts without being logged in
+ - `403` when a user tries to access other users drafts
+ - `404` when a resource isn't found
